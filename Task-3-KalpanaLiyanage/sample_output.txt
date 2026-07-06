@@ -1,0 +1,95 @@
+============================================================
+              AI TECH STACK RECOMMENDER
+============================================================
+Find the career path that best matches your skills.
+Enter at least 3 skills separated by commas.
+
+Example: python, cloud computing, automation
+============================================================
+
+Enter your skills: python, cloud computing, automation, docker
+
+============================================================
+              TOP CAREER RECOMMENDATIONS
+============================================================
+
+1. Devops Engineer
+   Similarity Score: 41.37%
+   Match Strength : ████████░░░░░░░░░░░░ 41.37%
+
+   Related Skills:
+   - Linux
+   - Docker
+   - Kubernetes
+   - AWS
+   - Cloud Computing
+   - Automation
+   - CI/CD
+
+   Matching Skills:
+   - Cloud Computing
+   - Automation
+   - Docker
+   Matched 3 out of 4 entered skills.
+
+   Suggested Skills To Learn Next:
+   - Linux
+   - Kubernetes
+   - AWS
+   - CI/CD
+------------------------------------------------------------
+
+2. Cloud Engineer
+   Similarity Score: 30.2%
+   Match Strength : ██████░░░░░░░░░░░░░░ 30.2%
+
+   Related Skills:
+   - AWS
+   - Azure
+   - Google Cloud
+   - Cloud Computing
+   - Linux
+   - Networking
+   - Docker
+   - Security
+   - Automation
+
+   Matching Skills:
+   - Cloud Computing
+   - Automation
+   - Docker
+   Matched 3 out of 4 entered skills.
+
+   Suggested Skills To Learn Next:
+   - AWS
+   - Azure
+   - Google Cloud
+   - Linux
+   - Networking
+------------------------------------------------------------
+
+3. Site Reliability Engineer
+   Similarity Score: 22.02%
+   Match Strength : ████░░░░░░░░░░░░░░░░ 22.02%
+
+   Related Skills:
+   - Linux
+   - Cloud Computing
+   - Kubernetes
+   - Monitoring
+   - Automation
+   - Reliability
+   - Devops
+
+   Matching Skills:
+   - Cloud Computing
+   - Automation
+   Matched 2 out of 4 entered skills.
+
+   Suggested Skills To Learn Next:
+   - Linux
+   - Kubernetes
+   - Monitoring
+   - Reliability
+   - Devops
+------------------------------------------------------------
