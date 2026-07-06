@@ -1,0 +1,22 @@
+SMART STUDENT ASSISTANT CHATBOT
+
+Example 1: Computer Engineering
+
+Enter your choice (1-7): 2
+Student: python
+Smart Student Assistant: Python is beginner-friendly and widely used in AI, automation, web development, and data science.
+Student: git
+Smart Student Assistant: Git is a version control system that tracks changes in your code and supports team collaboration.
+Student: back
+Smart Student Assistant: Returning to Main Menu...
+
+Example 2: Student Health and Relaxation
+
+Enter your choice (1-7): 4
+Student: stress
+Smart Student Assistant: Manage stress by taking regular breaks, exercising, and maintaining a healthy routine.
+Student: sleep
+Smart Student Assistant: Aim for 7-9 hours of quality sleep each night to improve concentration and learning.
+Student: exit
+Thank you for using Smart Student Assistant Chatbot.
+Goodbye!
