@@ -1,0 +1,38 @@
+AI Smart Document Scanner & OCR System
+
+Image Details
+File Name     : sample_invoice.jpeg
+Width         : 1132 px
+Height        : 1600 px
+Image Size    : 1132 x 1600
+Format        : JPEG
+File Size     : 67.22 KB
+
+Image Quality
+Blur Score    : 573.18
+Quality       : Good
+
+OCR Statistics
+Words Detected      : 55
+Characters Detected : 340
+Average Confidence  : 94.87%
+Processing Time     : 0.80 seconds
+
+Extracted Text
+inquire@envexa.mail
+Template.net |
+Paid Invoice Receipt
+[YOUR COMPANY NAME]
+Bill To:
+Customer Name: Jasen Gaylord
+Address: Colorado Springs, CO 80901
+Email: jasen@you.mail
+Earphone 2 $50.00 $100.00
+Speakers 1 $150.00 $150.00
+Subtotal $250.00
+Tax (10%) $25.00
+Total Amount $275.00
+Payment Method: Credit Card - 12 3456 7890 1234
+Authorized Signature:
+[YOUR NAME]
+Receipt Templates @ Template.net

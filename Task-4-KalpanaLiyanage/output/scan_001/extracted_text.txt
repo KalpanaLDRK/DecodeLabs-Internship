@@ -1,0 +1,17 @@
+inquire@envexa.mail
+Template.net |
+Paid Invoice Receipt
+[YOUR COMPANY NAME]
+Bill To:
+Customer Name: Jasen Gaylord
+Address: Colorado Springs, CO 80901
+Email: jasen@you.mail
+Earphone 2 $50.00 $100.00
+Speakers 1 $150.00 $150.00
+Subtotal $250.00
+Tax (10%) $25.00
+Total Amount $275.00
+Payment Method: Credit Card - 12 3456 7890 1234
+Authorized Signature:
+[YOUR NAME]
+Receipt Templates @ Template.net

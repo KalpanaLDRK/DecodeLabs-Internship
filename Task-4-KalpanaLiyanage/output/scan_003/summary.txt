@@ -1,0 +1,57 @@
+AI Smart Document Scanner & OCR System
+
+Image Details
+File Name     : sample_receipt.jpeg
+Width         : 800 px
+Height        : 1131 px
+Image Size    : 800 x 1131
+Format        : JPEG
+File Size     : 54.25 KB
+
+Image Quality
+Blur Score    : 327.16
+Quality       : Good
+
+OCR Statistics
+Words Detected      : 58
+Characters Detected : 334
+Average Confidence  : 92.66%
+Processing Time     : 0.51 seconds
+
+Extracted Text
+Receipt Number: 123456
+
+Date: January 15, 2029
+
+Hotel
+
+Hotel phone
+
+Hotel address:
+
+Invoice to:
+
+Name: Stephen Williams
+
+Company Name: PRTWAS.
+
+Address: 24th South Van Ness Ave.
+
+City/State/Postal Code: 94016
+
+Country: USA
+
+Phone number: 1-888-888-8888
+
+Number Additionalcharges for the line
+
+8 $200 5
+
+Customize this hotel receipt template at of Cash
+Card/Check: No
+$1,200
+
+Sales tax: $100
+
+Receipts
+TOTAL:
